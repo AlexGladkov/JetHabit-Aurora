@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=JetHabit
+Comment=Habit tracker for Aurora OS
+Icon=tech.mobiledeveloper.jethabit
+Exec=/usr/bin/tech.mobiledeveloper.jethabit
+X-Nemo-Application-Type=silica-qt5
+
+[X-Application]
+Permissions=UserDirs
+OrganizationName=tech.mobiledeveloper
+ApplicationName=jethabit
